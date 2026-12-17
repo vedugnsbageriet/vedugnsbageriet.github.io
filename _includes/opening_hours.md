@@ -1,8 +1,8 @@
-Glada nyheter!!
+Öppettider fram till jul:
 
-Bageriet öppnar igen Torsdag 29/10 kl 9-16
+v.53 Torsdag-Lördag 9-16(15)
 
-Fredag 9-16, Lördag 9-15, fram till jul!
+21-23/12 9-16
 
 Välkommen!
 
